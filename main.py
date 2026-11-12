@@ -1,3 +1,6 @@
+"""Calculates the time until a given point in time."""
+
+
 
 # TODO: define and implement function time_until()
 
