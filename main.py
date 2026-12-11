@@ -1,8 +1,6 @@
-"""Calculates the time until a given point in time."""
+"""Calculates the time until a given date or point in time."""
 
-
-
-# TODO: define and implement function time_until()
+# TODO: define and implement the function time_until()
 
 
 if __name__ == '__main__':

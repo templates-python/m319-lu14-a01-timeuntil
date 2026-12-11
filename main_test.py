@@ -1,10 +1,9 @@
-"""Unit tests for the module main."""
-
+"""Unit tests for the program time until."""
 
 
 def test_time_until_function_exists():
     """
-    Tests time until function exists.
+    The function time_until exists.
     """
-    from main import time_until
-    assert callable(time_until), "The 'time_until' function is not implemented."
+    from main import time_until  # pylint: disable=import-outside-toplevel
+    assert callable(time_until), 'The function time_until is not implemented.'
